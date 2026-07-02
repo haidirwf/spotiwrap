@@ -15,11 +15,7 @@ export default function Home() {
             <span className="text-xl font-bold tracking-tight">SpotiWrap</span>
           </div>
 
-          <form action={login}>
-            <Button type="submit" variant="outline" size="sm">
-              Log In
-            </Button>
-          </form>
+
         </div>
       </header>
 
@@ -157,14 +153,9 @@ export default function Home() {
             {/* Beautiful Overlay to blur mock content */}
             <div className="absolute inset-0 bg-gradient-to-t from-[#18181B] via-transparent to-[#18181B]/10 pointer-events-none" />
             <div className="absolute inset-0 flex items-center justify-center backdrop-blur-[2px]">
-              <div className="rounded-xl border border-[#27272A] bg-[#09090B]/90 px-6 py-4 text-center shadow-lg max-w-sm mx-4">
-                <h3 className="text-lg font-semibold mb-1">Connect to View Your Leaderboard</h3>
-                <p className="text-xs text-[#A1A1AA] mb-4">Log in securely with your Spotify account to see your real-time analytics.</p>
-                <form action={login}>
-                  <Button type="submit" size="sm" className="w-full">
-                    Connect Account
-                  </Button>
-                </form>
+              <div className="rounded-xl border border-[#27272A] bg-[#09090B]/95 px-6 py-5 text-center shadow-lg max-w-sm mx-4">
+                <h3 className="text-base font-bold mb-1">Connect to View Your Leaderboard</h3>
+                <p className="text-xs text-[#A1A1AA]">Log in securely using the button above to authorize and view your real-time statistics.</p>
               </div>
             </div>
           </div>
